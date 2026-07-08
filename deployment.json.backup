@@ -1,0 +1,45 @@
+{
+  "dlpName": "VanaProject",
+  "tokenName": "VanaProjectToken",
+  "tokenSymbol": "VPT",
+  "privateKey": "0x14ab2eca18507312a768ae0c8d0e08c05654977389c5713be0497c385256935b",
+  "address": "0x0eb4d3cC5793be6B30b12c76201C256d94e04359",
+  "publicKey": "0x046b607d9113d52657d036d03cf61f844361258223864963a9db66aa07fae634b4e6fdd8011055a11002e7f2a82e6ccd9873cb2d6a70b08efc0150b867fed83da2",
+  "githubUsername": "Bilalobox",
+  "pinataApiKey": "d08f218b8e224bc471e4",
+  "pinataApiSecret": "0689dfd49ca6d7dc3626755c6f22f9d94551ed45324e5b980ada65af5504bbb9",
+  "googleClientId": "0689dfd49ca6d7dc3626755c6f22f9d94551ed45324e5b980ada65af5504bbb9",
+  "googleClientSecret": "0689dfd49ca6d7dc3626755c6f22f9d94551ed45324e5b980ada65af5504bbb9",
+  "proofRepo": "https://github.com/Bilalobox/vanaproject-proof",
+  "refinerRepo": "https://github.com/Bilalobox/vanaproject-refiner",
+  "network": "moksha",
+  "rpcUrl": "https://rpc.moksha.vana.org",
+  "chainId": 14800,
+  "state": {
+    "contractsDeployed": true,
+    "dataDAORegistered": true,
+    "proofConfigured": false,
+    "proofPublished": false,
+    "refinerConfigured": false,
+    "refinerPublished": false,
+    "uiConfigured": false,
+    "proofGitSetup": true,
+    "refinerGitSetup": true
+  },
+  "contracts": {
+    "tokenAddress": "0xB192c63806e0513A529226947e248DBfe2384fba",
+    "proxyAddress": "0x78E9258D118C45dB4882C1b6bE7F9bFc7Cd11a63",
+    "vestingAddress": "0x50288FEe86868A6086894F76d9D902aad6528e2a"
+  },
+  "tokenAddress": "0xB192c63806e0513A529226947e248DBfe2384fba",
+  "proxyAddress": "0x78E9258D118C45dB4882C1b6bE7F9bFc7Cd11a63",
+  "vestingAddress": "0x50288FEe86868A6086894F76d9D902aad6528e2a",
+  "errors": {
+    "proofConfigured": {
+      "message": "Command failed: git push -u origin main",
+      "timestamp": "2026-07-08T17:59:33.160Z",
+      "stack": "Error: Command failed: git push -u origin main\n    at genericNodeError (node:internal/errors:985:15)\n    at wrappedFn (node:internal/errors:539:14)\n    at checkExecSyncError (node:child_process:925:11)\n    at execSync (node:child_process:997:15)\n    at handleAutomaticDeployment (C:\\Users\\Bilalobox\\vana-project\\scripts\\deploy-proof.js:192:5)\n    at deployProof (C:\\Users\\Bilalobox\\vana-project\\scripts\\deploy-proof.js:500:26)\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)"
+    }
+  },
+  "dlpId": 194
+}
